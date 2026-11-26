@@ -10,6 +10,7 @@
 | [0283-move-zeroes](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0283-move-zeroes) |
 | [0877-stone-game](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0877-stone-game) |
 | [1512-number-of-good-pairs](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/1512-number-of-good-pairs) |
+| [2942-find-words-containing-character](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/2942-find-words-containing-character) |
 ## Math
 |  |
 | ------- |
@@ -67,6 +68,7 @@
 | ------- |
 | [0412-fizz-buzz](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0709-to-lower-case) |
+| [2942-find-words-containing-character](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/2942-find-words-containing-character) |
 ## Simulation
 |  |
 | ------- |
