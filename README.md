@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0031-next-permutation) |
 | [0189-rotate-array](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0189-rotate-array) |
@@ -46,6 +47,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0031-next-permutation) |
 | [0189-rotate-array](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0189-rotate-array) |
