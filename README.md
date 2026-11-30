@@ -8,6 +8,7 @@
 | [0027-remove-element](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0031-next-permutation) |
 | [0189-rotate-array](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0283-move-zeroes) |
 | [0877-stone-game](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0877-stone-game) |
 | [1512-number-of-good-pairs](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/1512-number-of-good-pairs) |
@@ -18,6 +19,7 @@
 | [0189-rotate-array](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0263-ugly-number) |
+| [0268-missing-number](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0877-stone-game) |
@@ -57,6 +59,7 @@
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0268-missing-number) |
 | [1512-number-of-good-pairs](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/1512-number-of-good-pairs) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -88,4 +91,16 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0509-fibonacci-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
