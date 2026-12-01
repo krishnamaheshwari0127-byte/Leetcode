@@ -7,6 +7,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0031-next-permutation) |
+| [0066-plus-one](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0283-move-zeroes) |
@@ -16,6 +17,7 @@
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/krishnamaheshwari0127-byte/Leetcode/tree/master/0263-ugly-number) |
